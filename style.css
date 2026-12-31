@@ -35,3 +35,4 @@ h3{font-size:28px;margin:22px 0 0;letter-spacing:-1px}
 article p{margin-top:8px}
 @media(max-width:760px){nav{gap:14px}header{height:70px;font-size:13px}.logo{font-size:18px}.hero,.grid{grid-template-columns:100%;gap:38px}section{padding:44px 0}h1{font-size:17vw;margin:24px 0}.hero p,#intro{font-size:18px}h2{font-size:34px}footer{font-size:10px}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
+.hero small{font-size:clamp(16px,5.3vw,25px);letter-spacing:0.5px}
